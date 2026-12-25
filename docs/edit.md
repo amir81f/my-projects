@@ -4,7 +4,7 @@
 2. این دستور را بزن:
 
 ```bash
-python3 edit.py clips/ --project gashti
+python3 edit.py --project gashti
 ```
 
 خروجی و گزارش کات‌ها در پوشهٔ `output/` ساخته می‌شود.
