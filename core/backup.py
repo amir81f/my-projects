@@ -79,4 +79,5 @@ def run(minutes=None):
 
 
 if __name__ == "__main__":
-    run(float(sys.argv[1]) if len(sys.argv) > 1 else None)
+    if not is_running():
+        run(float(sys.argv[1]) if len(sys.argv) > 1 else None)
