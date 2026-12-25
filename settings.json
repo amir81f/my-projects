@@ -1,0 +1,12 @@
+{
+  "edit": {
+    "seconds": 8,
+    "width": 1280,
+    "height": 720,
+    "fps": 25
+  },
+  "backup": {
+    "minutes": 10,
+    "keep": 50
+  }
+}
