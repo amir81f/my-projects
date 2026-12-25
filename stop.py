@@ -1,12 +1,13 @@
-"""خاموش کردن بکاپ خودکار."""
+"""خاموش کردن کامل بکاپ خودکار، بعد از ری‌استارت هم روشن نمی‌شود."""
 import time
 
-from core import backup
+from core import autostart, backup
 
 
 def main():
+    removed = autostart.disable()
     if not backup.is_running():
-        print("بکاپ روشن نیست.")
+        print("بکاپ خاموش شد." if removed else "بکاپ روشن نیست.")
         return
     backup.STOP.touch()
     for _ in range(40):

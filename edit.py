@@ -1,6 +1,6 @@
 """تدوین ویدیو.
 
-python3 edit.py clips/
+python3 edit.py                 همهٔ ویدیوهای پوشهٔ clips
 python3 edit.py clips/ --project gashti -o out.mp4
 python3 edit.py --list
 """
@@ -28,10 +28,11 @@ def main():
         for project in projects.values():
             print(f"{project.slug:12} {project.name}")
         return
-    if not args.clips:
-        ap.error("ویدیو یا پوشهٔ ویدیوها را بده")
+    folder = ROOT / "clips"
+    if not args.clips and not folder.is_dir():
+        ap.error("ویدیوها را در پوشهٔ clips بگذار")
     project = projects.get(args.project) or VideoProject("video", "ویدیو")
-    project.build(args.clips, args.out)
+    project.build(args.clips or [folder], args.out)
 
 
 if __name__ == "__main__":

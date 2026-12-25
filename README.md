@@ -5,8 +5,8 @@
 ## شروع
 
 ```bash
-python3 start.py          # روشن کردن بکاپ ۱۰ دقیقه‌ای
-python3 edit.py clips/    # تدوین ویدیوهای یک پوشه
+python3 start.py          # راه‌اندازی خودکار، با یک سؤال دربارهٔ بکاپ
+python3 edit.py           # تدوین ویدیوهای پوشهٔ clips
 python3 edit.py --list    # فهرست پروژه‌ها
 ```
 
